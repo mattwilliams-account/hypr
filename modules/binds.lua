@@ -6,7 +6,7 @@
 local terminal    = "kitty"
 local fileManager = "pcmanfm"
 local menu        = "rofi -show drun -show-icons"
-local browser     = "zen"
+local browser     = "firefox"
 local screenShot = 'grim -g "$(slurp)" - | swappy -f - '
 ---------------------
 ---- KEYBINDINGS ----
