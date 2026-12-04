@@ -2,14 +2,14 @@
 --- MONITORS ---
 ----------------
 hl.monitor({
-	output = "HDMI-A-1",
+	output = "DP-1",
 	mode = "1920x1080@165",
 	position = "auto",
 	scale = "auto",
 })
 hl.monitor({
 	output = "DP-3",
-	mode = "1920x1080@165",
+	mode = "3440x1440@144",
 	position = "auto",
 	scale = "auto",
 })
