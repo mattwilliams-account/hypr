@@ -6,6 +6,7 @@ hl.monitor({
 	mode = "1920x1080@165",
 	position = "auto",
 	scale = "auto",
+	transform = 1,
 })
 hl.monitor({
 	output = "DP-3",
